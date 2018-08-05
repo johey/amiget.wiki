@@ -12,6 +12,8 @@
             register this file
             continue
           else:
+            if existing file is registered for another package:
+              display conflict report
             abort
 
         extract file from archive
